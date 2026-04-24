@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;        /* 👈 allow page to grow */
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-y: auto;         /* 👈 enable vertical scroll */
+}
+
+.register-wrapper {
+    width: 850px;
+    min-height: 500px;   /* 👈 change height to min-height */
+    background: #fff;
+    border-radius: 20px;
+    display: flex;
+    overflow: visible;   /* 👈 allow content to show */
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* LEFT PANEL */
+.left-panel {
+    width: 45%;
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.face {
+    font-size: 80px;
+    margin-bottom: 20px;
+    transition: transform 0.4s ease;
+}
+
+.left-panel h2 {
+    margin-bottom: 10px;
+}
+
+.left-panel p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    width: 55%;
+    padding: 35px 40px;
+}
+
+.right-panel h1 {
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    border-color: #a6c1ee;
+    box-shadow: 0 0 8px rgba(166,193,238,0.5);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #a6c1ee;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+button:hover {
+    background: #7f9cf5;
+    transform: translateY(-2px);
+}
+
+.login-text {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.login-text a {
+    color: #7f9cf5;
+    text-decoration: none;
+}
